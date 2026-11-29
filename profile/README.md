@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="sarrisoft-titol.png" alt="Sarri Soft · Powered by imagination." width="720">
+  <img src="https://sarri-soft.github.io/PoliticFighter29N2026/sarrisoft-titol.png" alt="Sarri Soft · Powered by imagination." width="720">
 </p>
 
 <p align="center"><i>Made at night. Played anytime.</i></p>
